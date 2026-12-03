@@ -59,9 +59,81 @@ It adds a custom world, 81 custom enchantments, levelled mobs, Blood Moons, zomb
 
 ## 🎬 One Life Jellyfin
 
-Movie night for the community: our own **Netflix-style Jellyfin** at
-[jellyfin.onelifehardcore.net](https://jellyfin.onelifehardcore.net). No account needed. Browse Discover, grab a movie or
-the seasons you want, and start watching while it's still downloading. Custom home page, title popups and player, all built in-house.
+Movie night for the community. **[jellyfin.onelifehardcore.net](https://jellyfin.onelifehardcore.net)** is our own streaming site:
+a standard [Jellyfin](https://jellyfin.org) server, rebuilt on top to look and feel like Netflix. **No account needed**: open the
+link and you're in.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/One-Life-Hardcore/.github/main/profile/jellyfin/home.jpg" width="820" alt="One Life Jellyfin home page">
+</div>
+
+### What we built on top of Jellyfin
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🏠 A new home page**<br>
+A big banner that changes title every 15 seconds with a slow zoom and fade, then Continue Watching, Next Up,
+*New in your library*, *Recommended*, *New movies*, *New series* and *Top rated*.
+
+**🧭 Discover**<br>
+Around 900 popular movies and shows, sorted into rows by genre. Each row slides through up to 5 pages, with page dots
+and a *Show more* view for the full list.
+
+**⬇️ Download in one click**<br>
+Pick a movie, or just the seasons or episodes you want, and it's added to the library. Episodes become watchable
+one by one while the rest of the season is still coming in. A live *Downloads* page shows progress, with pause,
+resume and cancel.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/One-Life-Hardcore/.github/main/profile/jellyfin/discover.jpg" alt="Discover rows">
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/One-Life-Hardcore/.github/main/profile/jellyfin/popup.jpg" alt="Title popup">
+
+</td>
+<td width="50%" valign="top">
+
+**🪟 Title popups**<br>
+Every poster opens a popup over the page instead of a new page: Play or Resume, favorite, the episode list,
+a season picker and *More like this*. Back takes you exactly where you were.
+
+**📚 Library and search**<br>
+Movies, Shows and Favorites as sliding rows, with downloads in progress at the front. A full-screen search
+(press <kbd>/</kbd>) covers both the library and Discover.
+
+**⚡ Fast and clean**<br>
+Artwork is pre-sized on the server so posters appear instantly. The address bar stays clean, a refresh brings
+you back to the same page, and Jellyfin's clutter (toolbars, folder counts, extra menus) is gone.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**▶️ A Netflix-style player**<br>
+Big back button and title, ±5 seconds and play/pause in the middle of the screen, a scene preview when you hover
+the timeline, one *Audio & Subtitles* menu, a vertical volume slider, previous/next episode next to the title,
+and a picture that always fills the screen.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/One-Life-Hardcore/.github/main/profile/jellyfin/player.jpg" alt="Video player">
+
+</td>
+</tr>
+</table>
+
+<sub>How it works: nothing in Jellyfin itself is modified. Our nginx adds one script and one stylesheet to Jellyfin's web
+app, and a small Python service handles the download buttons. Plain JavaScript and CSS, no build step.</sub>
 
 [Open the site →](https://jellyfin.onelifehardcore.net)
 
