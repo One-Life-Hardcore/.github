@@ -57,6 +57,14 @@ It adds a custom world, 81 custom enchantments, levelled mobs, Blood Moons, zomb
 
 </div>
 
+## 🎬 One Life Jellyfin
+
+Movie night for the community: our own **Netflix-style Jellyfin** at
+[jellyfin.onelifehardcore.net](https://jellyfin.onelifehardcore.net). No account needed. Browse Discover, grab a movie or
+the seasons you want, and start watching while it's still downloading. Custom home page, title popups and player, all built in-house.
+
+[Open the site →](https://jellyfin.onelifehardcore.net)
+
 ## ✨ Built in-house
 
 Almost everything you see in game and on the website is made by us: the death bans, the anti-combat-log, the
@@ -71,7 +79,9 @@ Lobby queue, teams, wills, ghosts, stat cards, item history, Blood Moons, the Di
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**[Website](https://onelifehardcore.net)** · **[Wiki](https://onelifehardcore.net/wiki)** · **[Network](https://onelifehardcore.net/server-info)** · **[Store](https://onelifehardcore.net/store)** · **[Discord](https://discord.gg/xR55H8zGD4)**
+**[Website](https://onelifehardcore.net)** · **[Wiki](https://onelifehardcore.net/wiki)** · **[Network](https://onelifehardcore.net/server-info)** · **[Store](https://onelifehardcore.net/store)** · **[Jellyfin](https://jellyfin.onelifehardcore.net)** · **[Discord](https://discord.gg/xR55H8zGD4)**
 
 </div>
