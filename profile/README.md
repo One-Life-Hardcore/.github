@@ -53,15 +53,22 @@ It adds a custom world, 81 custom enchantments, levelled mobs, Blood Moons, zomb
 
 | 👥 Players | 💀 Deaths | ⛏️ Blocks mined | 🧭 Distance travelled | 🔌 Custom plugins |
 | :---: | :---: | :---: | :---: | :---: |
-| **1,600+** | **870+** | **3.8 M+** | **42,000+ km** | **38** |
+| **1,600+** | **870+** | **3.8 M+** | **42,000+ km** | **39** |
 
 </div>
+
+## 🎮 More than Minecraft
+
+The same box also runs game servers for the community: **130+ games one click away**, from Valheim, Satisfactory,
+7 Days to Die and Rust to Enshrouded, V Rising, Windrose, Core Keeper and FiveM. A server only takes up space once
+it's launched.
 
 ## ✨ Built in-house
 
 Almost everything you see in game and on the website is made by us: the death bans, the anti-combat-log, the
 Lobby queue, teams, wills, ghosts, stat cards, item history, Blood Moons, the Discord bridge, the
-[community wiki](https://onelifehardcore.net/wiki) and the staff dashboard.
+[community wiki](https://onelifehardcore.net/wiki), the staff dashboard, the owner panel that runs every server, and a
+private movie site for the community.
 
 <div align="center">
 
