@@ -12,7 +12,7 @@
 
 [![Players online](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.mcsrvstat.us%2F3%2Fplay.onelifehardcore.net&query=%24.players.online&suffix=%20online&label=players&color=22c55e&style=flat-square&labelColor=0b1220)](https://onelifehardcore.net)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fonelifehardcore.net&up_message=online&down_message=down&label=website&style=flat-square&labelColor=0b1220)](https://onelifehardcore.net)
-![Java and Bedrock](https://img.shields.io/badge/Java_&_Bedrock-26.3-38bdf8?style=flat-square&labelColor=0b1220)
+![Java and Bedrock](https://img.shields.io/badge/Java_&_Bedrock-26.4.1-38bdf8?style=flat-square&labelColor=0b1220)
 ![Bedrock port](https://img.shields.io/badge/Bedrock_port-19132-2563eb?style=flat-square&labelColor=0b1220)
 ![No pay-to-win](https://img.shields.io/badge/store-no_pay--to--win-38bdf8?style=flat-square&labelColor=0b1220)
 
@@ -34,17 +34,17 @@ play.onelifehardcore.net
 <td width="50%" valign="top">
 
 ### ☠️ One Life Hardcore
-The original. **Die once and you're out for good.** No respawns, no second chances, and strong anti-cheat so every
-fight is fair.
+**Die once and you're out for good.** No respawns, no second chances, and strong anti-cheat so every fight is fair.
+Everyone plays in one world that started fresh in December 2026, and ranks and playtime from the original came along.
 
 [About the server →](https://onelifehardcore.net/onelifehardcore)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌱 One Life Hardcore 2.0
-**A fresh world next to the original**, with the same one-life rules. Your rank and playtime come with you, and
-this winter it has an advent calendar, Krampus and Revive Tokens.
+### 🪦 One Life Hardcore Legacy
+**The original server, retired in December 2026.** This is where it all started: 3.9 million blocks
+mined and more than 1,000 deaths. You can't join it anymore.
 
 [Latest news →](https://onelifehardcore.net/news)
 
@@ -52,7 +52,7 @@ this winter it has an advent calendar, Krampus and Revive Tokens.
 </tr>
 </table>
 
-<div align="center"><sub>Join on one address, then pick your server with the compass in the Lobby.</sub></div>
+<div align="center"><sub>Everyone lands in the Lobby first. Use the compass there to join One Life Hardcore.</sub></div>
 
 ## 📊 By the numbers
 
@@ -60,7 +60,9 @@ this winter it has an advent calendar, Krampus and Revive Tokens.
 
 | 👥 Players | 💀 Eliminated | ⛏️ Blocks mined | 🧭 Distance travelled | 🔌 Custom plugins |
 | :---: | :---: | :---: | :---: | :---: |
-| **1,900+** | **1,100+** | **3.9 M+** | **43,000+ km** | **38** |
+| **2,100+** | **1,100+** | **4.8 M+** | **52,000+ km** | **40** |
+
+<sub>Both servers together, December 2026</sub>
 
 </div>
 
